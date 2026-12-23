@@ -3,7 +3,7 @@
 
 package:
   name: r-satellite
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4c79cd6949de0c198213151adc6c6a3d6b0b19312db235fc4d3aba82225f8cab
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
